@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171b16">
+  <title>DayZ | Registro de Sobrevivente</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header class="hero">
+      <p class="eyebrow">REPÚBLICA DE CHERNARUS</p>
+      <h1>REGISTRO DE SOBREVIVENTE</h1>
+      <p class="subtitle">O mundo caiu. Sua história continua.</p>
+
+      <div class="warning">
+        <span class="status-dot"></span>
+        CENTRAL DE REGISTRO — TRANSMISSÃO INSTÁVEL
+      </div>
+    </header>
+
+    <form id="meuFormulario">
+
+      <!-- 01 - IDENTIFICAÇÃO -->
+      <section class="form-section">
+
+        <div class="section-heading">
+          <span>01</span>
+          <div>
+            <h2>Identificação</h2>
+            <p>Informações básicas do sobrevivente.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+
+          <div class="field">
+            <label for="nome">Nome do sobrevivente *</label>
+            <input type="text" id="nome" name="nome"
+              placeholder="Ex.: Alexei Volkov" required maxlength="60">
+          </div>
+
+          <div class="field">
+            <label for="apelido">Apelido / Codinome</label>
+            <input type="text" id="apelido" name="apelido"
+              placeholder="Como será conhecido?" maxlength="40">
+          </div>
+
+          <div class="field">
+            <label for="idade">Idade *</label>
+            <input type="number" id="idade" name="idade"
+              min="18" max="100" placeholder="18" required>
+          </div>
+
+          <div class="field">
+            <label for="origem">Local de origem</label>
+            <input type="text" id="origem" name="origem"
+              placeholder="Cidade ou país">
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail de contato *</label>
+            <input type="email" id="email" name="email"
+              placeholder="sobrevivente@email.com" required>
+          </div>
+
+          <div class="field">
+            <label for="plataforma">Plataforma *</label>
+            <select id="plataforma" name="plataforma" required>
+              <option value="">Selecione</option>
+              <option>PC</option>
+              <option>PlayStation</option>
+              <option>Xbox</option>
+            </select>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 02 - PERFIL -->
+      <section class="form-section">
+
+        <div class="section-heading">
+          <span>02</span>
+          <div>
+            <h2>Perfil de sobrevivência</h2>
+            <p>Como você enfrenta o apocalipse?</p>
+          </div>
+        </div>
+
+        <div class="grid">
+
+          <div class="field">
+            <label for="experiencia">Experiência com DayZ</label>
+            <select id="experiencia" name="experiencia">
+              <option value="">Selecione</option>
+              <option>Iniciante — recém-chegado</option>
+              <option>Intermediário — já conheço Chernarus</option>
+              <option>Avançado — sobrevivente experiente</option>
+              <option>Veterano — conheço cada estrada</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="mapa">Mapa preferido</label>
+            <select id="mapa" name="mapa">
+              <option value="">Selecione</option>
+              <option>Chernarus</option>
+              <option>Livonia</option>
+              <option>Sakhal</option>
+              <option>Sem preferência</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label>Estilo de jogo</label>
+
+            <div class="choice-grid">
+              <label class="choice">
+                <input type="radio" name="estilo" value="PVP">
+                <span>PVP — combate</span>
+              </label>
+
+              <label class="choice">
+                <input type="radio" name="estilo" value="PVE">
+                <span>PVE — sobrevivência</span>
+              </label>
+
+              <label class="choice">
+                <input type="radio" name="estilo" value="Roleplay">
+                <span>Roleplay — interpretação</span>
+              </label>
+
+              <label class="choice">
+                <input type="radio" name="estilo" value="Híbrido">
+                <span>Híbrido — um pouco de tudo</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label>Habilidades principais (selecione quantas quiser)</label>
+
+            <div class="choice-grid">
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Medicina">
+                <span>Medicina</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Caça">
+                <span>Caça</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Construção de base">
+                <span>Construção de base</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Mecânica">
+                <span>Mecânica</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Combate">
+                <span>Combate</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Exploração">
+                <span>Exploração</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Agricultura">
+                <span>Agricultura</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="habilidades" value="Culinária">
+                <span>Culinária</span>
+              </label>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 03 - EQUIPAMENTOS -->
+      <section class="form-section">
+
+        <div class="section-heading">
+          <span>03</span>
+          <div>
+            <h2>Equipamento e operação</h2>
+            <p>Prepare sua próxima incursão.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+
+          <div class="field">
+            <label for="arma">Arma / equipamento favorito</label>
+            <input type="text" id="arma" name="arma"
+              placeholder="Ex.: M4-A1, Mosin...">
+          </div>
+
+          <div class="field">
+            <label for="funcao">Função no grupo</label>
+            <select id="funcao" name="funcao">
+              <option value="">Selecione</option>
+              <option>Médico</option>
+              <option>Batedor</option>
+              <option>Atirador</option>
+              <option>Segurança</option>
+              <option>Caçador / coletor</option>
+              <option>Construtor</option>
+              <option>Líder</option>
+              <option>Indefinida</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label>Itens que costuma priorizar</label>
+
+            <div class="choice-grid">
+
+              <label class="choice">
+                <input type="checkbox" name="equipamentos" value="Comida e água">
+                <span>Comida e água</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="equipamentos" value="Medicamentos">
+                <span>Medicamentos</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="equipamentos" value="Munição">
+                <span>Munição</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="equipamentos" value="Ferramentas">
+                <span>Ferramentas</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="equipamentos" value="Peças de veículo">
+                <span>Peças de veículo</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" name="equipamentos" value="Materiais de construção">
+                <span>Materiais de construção</span>
+              </label>
+
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="microfone">Possui microfone?</label>
+            <select id="microfone" name="microfone">
+              <option value="">Selecione</option>
+              <option value="Sim">Sim</option>
+              <option value="Não">Não</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="servidor">Tipo de servidor preferido</label>
+            <select id="servidor" name="servidor">
+              <option value="">Selecione</option>
+              <option>Oficial</option>
+              <option>Comunitário vanilla</option>
+              <option>Modificado</option>
+              <option>Roleplay</option>
+              <option>Sem preferência</option>
+            </select>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 04 - DISPONIBILIDADE -->
+      <section class="form-section">
+
+        <div class="section-heading">
+          <span>04</span>
+          <div>
+            <h2>Disponibilidade e história</h2>
+            <p>Informe quando estará em campo.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+
+          <div class="field">
+            <label for="disponibilidade">Disponibilidade</label>
+            <select id="disponibilidade" name="disponibilidade">
+              <option value="">Selecione</option>
+              <option>Durante a manhã</option>
+              <option>Durante a tarde</option>
+              <option>Durante a noite</option>
+              <option>Madrugada</option>
+              <option>Horários variados</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="frequencia">Frequência de jogo</label>
+            <select id="frequencia" name="frequencia">
+              <option value="">Selecione</option>
+              <option>Todos os dias</option>
+              <option>Algumas vezes por semana</option>
+              <option>Apenas finais de semana</option>
+              <option>Ocasionalmente</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="historia">História do personagem / apresentação</label>
+            <textarea id="historia" name="historia" rows="5"
+              maxlength="1000"
+              placeholder="Conte de onde veio, como sobreviveu e o que procura neste mundo..."></textarea>
+            <small>Máximo de 1000 caracteres.</small>
+          </div>
+
+          <div class="field full">
+            <label for="objetivo">Qual é seu principal objetivo?</label>
+            <textarea id="objetivo" name="objetivo" rows="3"
+              maxlength="500"
+              placeholder="Encontrar um grupo, construir uma base, explorar o mapa..."></textarea>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 05 - CONFIRMAÇÃO -->
+      <section class="form-section final-section">
+
+        <div class="section-heading">
+          <span>05</span>
+          <div>
+            <h2>Confirmação</h2>
+            <p>Última etapa antes do registro.</p>
+          </div>
+        </div>
+
+        <label class="choice consent">
+          <input type="checkbox" id="regras"
+            name="aceitaRegras" value="Sim" required>
+          <span>
+            Confirmo que as informações são verdadeiras e aceito
+            respeitar as regras da comunidade. *
+          </span>
+        </label>
+
+        <button type="submit" class="submit-button">
+          ENVIAR REGISTRO <span>➜</span>
+        </button>
+
+        <p class="required-note">* Campos obrigatórios</p>
+
+      </section>
+
+    </form>
+
+    <!-- RESULTADO DO OBJETO -->
+    <section class="result-section" id="resultado" hidden aria-live="polite">
+
+      <div class="result-header">
+        <div>
+          <p class="eyebrow">TRANSMISSÃO RECEBIDA</p>
+          <h2>REGISTRO GERADO</h2>
+        </div>
+        <span class="success-mark">✓</span>
+      </div>
+
+      <p>
+        Os dados foram convertidos em um objeto JavaScript.
+        Abra o console do navegador (F12) para visualizar o objeto completo.
+      </p>
+
+      <pre id="saidaJson"></pre>
+
+    </section>
+
+    <footer>
+      DAYZ SURVIVOR NETWORK
+      <span>•</span>
+      SOBREVIVA A QUALQUER CUSTO
+    </footer>
+
+  </main>
+
+</body>
+</html>
